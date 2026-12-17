@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows_x64-0ea5e9?style=flat-square&logo=windows" alt="Windows x64">
   <img src="https://img.shields.io/badge/CAN--FD-64B_%2B_BRS-059669?style=flat-square" alt="CAN-FD 64B">
   <img src="https://img.shields.io/badge/MCP-Local_AI_Bridge-7c3aed?style=flat-square" alt="MCP">
-  <img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-2563eb?style=flat-square" alt="GPL-3.0 License">
 </p>
 
 **Rotor** 是面向机器人、电机驱动与汽车总线调试打造的原生桌面上位机（基于 Rust + GPUI），与 **ESP32-C5 无线调试器** 配合，支持 2.4G / 5G 双频无线 UDP 透传、有线串口 / TCP、64 字节 CAN-FD + BRS、标准 `.dbc` 解析与位域抠取、ESP32-C5 硬件 ID 范围滤波，以及本地安全 MCP AI 桥接。
@@ -39,7 +39,7 @@ Rotor/
 │   ├── h7-firmware/     # STM32H7 三路并发测试固件 (.bin) 与烧录说明
 │   └── dbc/             # 配套 DBC 测试协议 (五连杆 64B / 32 ID 压测 / MIT)
 ├── docs/                # 完整操作手册 (Markdown 与 PDF)
-├── LICENSE              # MIT 开源协议
+├── LICENSE              # GPL-3.0 开源协议
 └── README.md
 ```
 
