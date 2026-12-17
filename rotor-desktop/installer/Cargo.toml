@@ -1,0 +1,14 @@
+[package]
+name = "rotor_setup"
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true

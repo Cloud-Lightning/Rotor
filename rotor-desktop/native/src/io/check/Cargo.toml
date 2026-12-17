@@ -1,0 +1,13 @@
+[workspace]
+[package]
+name = "test-rotor-io"
+edition = "2024"
+version = "0.0.0"
+[lib]
+path = "lib.rs"
+[dependencies]
+anyhow = "1"
+csv = "1"
+crossbeam-channel = "0.5"
+serde = { version = "1", features = ["derive"] }
+serialport = "4"

@@ -1,0 +1,65 @@
+VERSION ""
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ACTUATOR HOST
+
+BO_ 257 MIT_CMD_101: 8 HOST
+ SG_ P_des : 7|16@0+ (0.0003814755,-12.5) [-12.5|12.5] "rad" Vector__XXX
+ SG_ V_des : 23|12@0+ (0.0146520146,-30) [-30|30] "rad/s" Vector__XXX
+ SG_ Kp : 27|12@0+ (0.1221001221,0) [0|500] "" Vector__XXX
+ SG_ Kd : 47|12@0+ (0.0012210012,0) [0|5] "" Vector__XXX
+ SG_ T_ff : 51|12@0+ (0.0048840049,-10) [-10|10] "Nm" Vector__XXX
+
+BO_ 258 MIT_CMD_102: 8 HOST
+ SG_ P_des : 7|16@0+ (0.0003814755,-12.5) [-12.5|12.5] "rad" Vector__XXX
+ SG_ V_des : 23|12@0+ (0.0146520146,-30) [-30|30] "rad/s" Vector__XXX
+ SG_ Kp : 27|12@0+ (0.1221001221,0) [0|500] "" Vector__XXX
+ SG_ Kd : 47|12@0+ (0.0012210012,0) [0|5] "" Vector__XXX
+ SG_ T_ff : 51|12@0+ (0.0048840049,-10) [-10|10] "Nm" Vector__XXX
+
+BO_ 513 MIT_FB_201: 8 ACTUATOR
+ SG_ ERR : 3|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ POS : 15|16@0+ (0.0003814755,-12.5) [-12.5|12.5] "rad" Vector__XXX
+ SG_ VEL : 31|12@0+ (0.0146520146,-30) [-30|30] "rad/s" Vector__XXX
+ SG_ TORQ : 35|12@0+ (0.0048840049,-10) [-10|10] "Nm" Vector__XXX
+ SG_ T_MOS : 55|8@0+ (1,0) [0|255] "C" Vector__XXX
+ SG_ T_ROT : 63|8@0+ (1,0) [0|255] "C" Vector__XXX
+
+BO_ 514 MIT_FB_202: 8 ACTUATOR
+ SG_ ERR : 3|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ POS : 15|16@0+ (0.0003814755,-12.5) [-12.5|12.5] "rad" Vector__XXX
+ SG_ VEL : 31|12@0+ (0.0146520146,-30) [-30|30] "rad/s" Vector__XXX
+ SG_ TORQ : 35|12@0+ (0.0048840049,-10) [-10|10] "Nm" Vector__XXX
+ SG_ T_MOS : 55|8@0+ (1,0) [0|255] "C" Vector__XXX
+ SG_ T_ROT : 63|8@0+ (1,0) [0|255] "C" Vector__XXX

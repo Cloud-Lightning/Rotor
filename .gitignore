@@ -1,0 +1,6 @@
+**/target/
+rotor-desktop/release/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
